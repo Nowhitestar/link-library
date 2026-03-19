@@ -1,5 +1,6 @@
 ---
 name: link-library
+version: "1.0.0"
 description: >
   Personal knowledge base that captures web content (articles, tweets/threads, videos, podcasts, images, PDFs)
   and makes it retrievable for future conversations and writing.
